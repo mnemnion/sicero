@@ -1,0 +1,519 @@
+{
+  "source": "https://archive.org/details/poetaelatinimino12baeh",
+  "page_image_template": "https://archive.org/download/poetaelatinimino12baeh/page/n{printed_page_plus_19}.jpg",
+  "aratea": [
+    {
+      "old": "laeiium",
+      "new": "laeuum",
+      "pages": [
+        8
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "luinine",
+      "new": "lumine",
+      "pages": [
+        9
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "jQuam",
+      "new": "Quam",
+      "pages": [
+        9
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "uestiait",
+      "new": "uestiuit",
+      "pages": [
+        10
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "Ceplieus",
+      "new": "Cepheus",
+      "pages": [
+        11,
+        25
+      ],
+      "count": 2,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "uiclerit",
+      "new": "uiderit",
+      "pages": [
+        12
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "iiaues",
+      "new": "naues",
+      "pages": [
+        13
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "pector^",
+      "new": "pectore",
+      "pages": [
+        13
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "Serpentera",
+      "new": "Serpentem",
+      "pages": [
+        14
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "Pormidans",
+      "new": "Formidans",
+      "pages": [
+        14
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "fiumine",
+      "new": "flumine",
+      "pages": [
+        15
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "eaute",
+      "new": "caute",
+      "pages": [
+        16
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "babebit",
+      "new": "habebit",
+      "pages": [
+        16
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "feretpr",
+      "new": "feretur",
+      "pages": [
+        16
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "Bxaequat",
+      "new": "Exaequat",
+      "pages": [
+        20
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "TantuSj",
+      "new": "Tantus,",
+      "pages": [
+        19
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "Soilertem",
+      "new": "Sollertem",
+      "pages": [
+        20
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "uokiuntur",
+      "new": "uoluuntur",
+      "pages": [
+        20
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "mortalibu^",
+      "new": "mortalibu'",
+      "pages": [
+        21
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "toUere",
+      "new": "tollere",
+      "pages": [
+        24
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "palinasque",
+      "new": "palmasque",
+      "pages": [
+        25
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "coUibus",
+      "new": "collibus",
+      "pages": [
+        25
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "luinborum",
+      "new": "lumborum",
+      "pages": [
+        26
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "perliibentur",
+      "new": "perhibentur",
+      "pages": [
+        8
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "fiectens",
+      "new": "flectens",
+      "pages": [
+        10
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "oeto",
+      "new": "octo",
+      "pages": [
+        19
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "Delpbinus",
+      "new": "Delphinus",
+      "pages": [
+        23
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "IUae",
+      "new": "Illae",
+      "pages": [
+        11
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "IUe",
+      "new": "Ille",
+      "pages": [
+        16,
+        25
+      ],
+      "count": 3,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "IUa",
+      "new": "Illa",
+      "pages": [
+        24
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "lam",
+      "new": "Iam",
+      "pages": [
+        6,
+        10,
+        22,
+        23,
+        24,
+        26
+      ],
+      "count": 7,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "loue",
+      "new": "Ioue",
+      "pages": [
+        3,
+        7
+      ],
+      "count": 2,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "luppiter",
+      "new": "Iuppiter",
+      "pages": [
+        15
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "louis",
+      "new": "Iouis",
+      "pages": [
+        5,
+        20
+      ],
+      "count": 2,
+      "evidence": "Verified against the 1879 printed page images; edition spellings retained."
+    },
+    {
+      "old": "liaud",
+      "new": "haud",
+      "pages": [
+        12
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "Ophiuclium",
+      "new": "Ophiuchum",
+      "pages": [
+        4
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "continetAnguem",
+      "new": "continet Anguem",
+      "pages": [
+        4
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "uiruni",
+      "new": "uirum",
+      "pages": [
+        5
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "Arctopbylax",
+      "new": "Arctophylax",
+      "pages": [
+        5
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "Subtg:",
+      "new": "Subter",
+      "pages": [
+        5
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "Sub pedibus profertur finita Booti^",
+      "new": "Sub pedibus profertur ... finita Booti,",
+      "pages": [
+        5
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images; ellipsis restores a printed lacuna."
+    },
+    {
+      "old": "liuic",
+      "new": "huic",
+      "pages": [
+        6
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "liaec",
+      "new": "haec",
+      "pages": [
+        6
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "Oontra",
+      "new": "Contra",
+      "pages": [
+        6
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "Arcf i",
+      "new": "Arcti",
+      "pages": [
+        6
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "lustratu^",
+      "new": "lustratu'",
+      "pages": [
+        11
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    },
+    {
+      "old": "Magnu Leo",
+      "new": "Magnu' Leo",
+      "pages": [
+        18
+      ],
+      "count": 1,
+      "evidence": "Verified against the 1879 printed page images."
+    }
+  ],
+  "prognostica": [
+    {
+      "old": "-^tque",
+      "new": "Atque",
+      "pages": [
+        27
+      ],
+      "count": 1,
+      "evidence": "Verified printed page27."
+    },
+    {
+      "old": "lam",
+      "new": "Iam",
+      "pages": [
+        28
+      ],
+      "count": 1,
+      "evidence": "Verified printed page28."
+    }
+  ],
+  "excluded_postclassical_lines": [
+    {
+      "page": 10,
+      "ocr": "Non multo leuiora putes instare pericla,"
+    },
+    {
+      "page": 10,
+      "ocr": "Ante nigras cautiis tenehras subducere puppim;"
+    },
+    {
+      "page": 10,
+      "ocr": "Sed Nepa non multum prior^ at prior exit ab undis."
+    },
+    {
+      "page": 12,
+      "ocr": "Sirion Jmnc Graeci praeclaro nomine dicimt"
+    },
+    {
+      "page": 18,
+      "ocr": "Quattuor huic simili nitentes mole feruntur:"
+    },
+    {
+      "page": 18,
+      "ocr": "Cui manus ad Soream^ cubitus cui spectat ad Austrum,"
+    },
+    {
+      "page": 24,
+      "ocr": "Anguitenem autem renouata luce refulget"
+    },
+    {
+      "page": 24,
+      "ocr": "Qui Fidis Arcadicae semper confinia tangit:"
+    },
+    {
+      "page": 25,
+      "ocr": "Late fusa uolat: in terras Idbitur unda,"
+    },
+    {
+      "page": 25,
+      "ocr": "Orionque metu peradsus conditur una,"
+    },
+    {
+      "page": 25,
+      "ocr": "Pace huius liceat causam explicuisse timoris,"
+    },
+    {
+      "page": 25,
+      "ocr": "Virgo, tua: mihi quaeso ueni placata^ Diana,"
+    },
+    {
+      "page": 25,
+      "ocr": "Haec fama est hominum^ haec per terras fama uagatur:"
+    }
+  ],
+  "retained_editorial_readings": [
+    "soera (page18: editor explicitly defends this reading)",
+    "uaecors (page25: manuscript H reading)",
+    "Ecus (page23: edition spelling)",
+    "Elided final s in Magnu, lustratu, mortalibu, Toruu, elapsu, Aquiloni, Orioni retained."
+  ],
+  "remaining_uncertain_ocr_lines": []
+}

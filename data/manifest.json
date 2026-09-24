@@ -1,0 +1,804 @@
+{
+  "format": 1,
+  "repository": "https://github.com/PerseusDL/canonical-latinLit.git",
+  "revision": "01272812b540bf6a948f358754e43e3d8926c367",
+  "license": "CC-BY-SA-4.0",
+  "sources": [
+    {
+      "path": "data/phi0474/phi001/phi0474.phi001.perseus-lat2.xml",
+      "work_id": "phi001",
+      "title": "Pro P. Quinctio",
+      "sha256": "2f5edbc4193f200e6043c875d3145a7260279063f1ec1bad022c6122effc651f",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi001/phi0474.phi001.perseus-lat2.xml",
+      "tokens": 8645,
+      "sentences": 806
+    },
+    {
+      "path": "data/phi0474/phi002/phi0474.phi002.perseus-lat2.xml",
+      "work_id": "phi002",
+      "title": "Pro Sex. Roscio Amerino",
+      "sha256": "562d840d45ef4734be44fd22bf808fe04827db230bdf85796cc4c76c48370afd",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi002/phi0474.phi002.perseus-lat2.xml",
+      "tokens": 13249,
+      "sentences": 966
+    },
+    {
+      "path": "data/phi0474/phi003/phi0474.phi003.perseus-lat2.xml",
+      "work_id": "phi003",
+      "title": "Pro Q. Roscio Comoedo",
+      "sha256": "deb21915fc2179cad79389ce99e4e21b3af053d74a157271143fa68756602637",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi003/phi0474.phi003.perseus-lat2.xml",
+      "tokens": 4762,
+      "sentences": 556
+    },
+    {
+      "path": "data/phi0474/phi004/phi0474.phi004.perseus-lat2.xml",
+      "work_id": "phi004",
+      "title": "Divinatio in Q. Caecilium",
+      "sha256": "38786c6be197bac877b523d548955b5a71ffecfb31a3ca8fd39ca8bac503b8fd",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi004/phi0474.phi004.perseus-lat2.xml",
+      "tokens": 5818,
+      "sentences": 375
+    },
+    {
+      "path": "data/phi0474/phi005/phi0474.phi005.perseus-lat2.xml",
+      "work_id": "phi005",
+      "title": "In C. Verrem",
+      "sha256": "f4a0c6e02d357ba104d61d192194b1877cde0948507d30fb3398ffe73e9ccaa8",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi005/phi0474.phi005.perseus-lat2.xml",
+      "tokens": 100438,
+      "sentences": 7332
+    },
+    {
+      "path": "data/phi0474/phi006/phi0474.phi006.perseus-lat2.xml",
+      "work_id": "phi006",
+      "title": "Pro M. Tullio",
+      "sha256": "6e3eb9702674312293b4fae9f67d878273e48c91406dfd126b8b18c621ef0aef",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi006/phi0474.phi006.perseus-lat2.xml",
+      "tokens": 3437,
+      "sentences": 282
+    },
+    {
+      "path": "data/phi0474/phi007/phi0474.phi007.perseus-lat2.xml",
+      "work_id": "phi007",
+      "title": "Pro M. Fonteio",
+      "sha256": "f0a55d3a61d87e5277cad5ef2d9375d86bd57c4337465f77032c9b9ba5b4c82b",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi007/phi0474.phi007.perseus-lat2.xml",
+      "tokens": 4539,
+      "sentences": 325
+    },
+    {
+      "path": "data/phi0474/phi008/phi0474.phi008.perseus-lat2.xml",
+      "work_id": "phi008",
+      "title": "Pro A. Caecina",
+      "sha256": "b12d67ff8e437307ff79ee782865556aad68e0a0ba521d80165ddabfd6a7e614",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi008/phi0474.phi008.perseus-lat2.xml",
+      "tokens": 10386,
+      "sentences": 685
+    },
+    {
+      "path": "data/phi0474/phi009/phi0474.phi009.perseus-lat2.xml",
+      "work_id": "phi009",
+      "title": "De Imperio Cn. Pompei Ad Quirites",
+      "sha256": "ce29597bc7146e962859f51bce83bbd1b0be1cafbe188f73b25e76aa8b0be4e2",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi009/phi0474.phi009.perseus-lat2.xml",
+      "tokens": 6713,
+      "sentences": 361
+    },
+    {
+      "path": "data/phi0474/phi010/phi0474.phi010.perseus-lat2.xml",
+      "work_id": "phi010",
+      "title": "Pro A. Cluentio",
+      "sha256": "7364381e80e57c2e84e8c5a0cc4735364acf63ff4d11d24c603b47ecb58fb849",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi010/phi0474.phi010.perseus-lat2.xml",
+      "tokens": 20932,
+      "sentences": 1428
+    },
+    {
+      "path": "data/phi0474/phi011/phi0474.phi011.perseus-lat2.xml",
+      "work_id": "phi011",
+      "title": "De Lege Agraria",
+      "sha256": "934a8333081aed8fdafb99906fd63c9e80b7eed76dc6fc5dcaf67865632e108d",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi011/phi0474.phi011.perseus-lat2.xml",
+      "tokens": 13782,
+      "sentences": 920
+    },
+    {
+      "path": "data/phi0474/phi012/phi0474.phi012.perseus-lat2.xml",
+      "work_id": "phi012",
+      "title": "Pro C. Rabirio Perduellionis Reo Ad Quirites",
+      "sha256": "7fbe3841a92f5fe6d0a17359703662553796334c6a0204e9b3f1e484012eb201",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi012/phi0474.phi012.perseus-lat2.xml",
+      "tokens": 3548,
+      "sentences": 274
+    },
+    {
+      "path": "data/phi0474/phi013/phi0474.phi013.perseus-lat2.xml",
+      "work_id": "phi013",
+      "title": "In L. Catilinam",
+      "sha256": "344862f8157ac8c22a73da3b4d3a7f01b15d095ab270cd9fadf58f92dff7c8f3",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi013/phi0474.phi013.perseus-lat2.xml",
+      "tokens": 12555,
+      "sentences": 678
+    },
+    {
+      "path": "data/phi0474/phi014/phi0474.phi014.perseus-lat2.xml",
+      "work_id": "phi014",
+      "title": "Pro L. Murena",
+      "sha256": "c31b431d5f662de1d393e6fe8fec3caa2be5bd6a115bc6c4de0c48edd917a35a",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi014/phi0474.phi014.perseus-lat2.xml",
+      "tokens": 10638,
+      "sentences": 764
+    },
+    {
+      "path": "data/phi0474/phi015/phi0474.phi015.perseus-lat2.xml",
+      "work_id": "phi015",
+      "title": "Pro P. Sulla",
+      "sha256": "06e3fad58b1f40a0bc6d74bc1e2d8a936f2a872d668cc826695c5fcf49a321db",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi015/phi0474.phi015.perseus-lat2.xml",
+      "tokens": 9304,
+      "sentences": 599
+    },
+    {
+      "path": "data/phi0474/phi016/phi0474.phi016.perseus-lat2.xml",
+      "work_id": "phi016",
+      "title": "Pro Archia Poeta",
+      "sha256": "da0003aec061860c824e8a83c2f7111be32416be438387b637cb8807f8346c3e",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi016/phi0474.phi016.perseus-lat2.xml",
+      "tokens": 3117,
+      "sentences": 166
+    },
+    {
+      "path": "data/phi0474/phi017/phi0474.phi017.perseus-lat2.xml",
+      "work_id": "phi017",
+      "title": "Pro L. Flacco",
+      "sha256": "9e330c7865e23feb7ffea64d14fe53876d04f9b89b71baa886bd806fdb726107",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi017/phi0474.phi017.perseus-lat2.xml",
+      "tokens": 10904,
+      "sentences": 929
+    },
+    {
+      "path": "data/phi0474/phi018/phi0474.phi018.perseus-lat2.xml",
+      "work_id": "phi018",
+      "title": "Cum Populo Gratias Egit",
+      "sha256": "d6b64ecb22f2ac9915c2e78969746973d36950182cfba7ef5e1faaf5ab808088",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi018/phi0474.phi018.perseus-lat2.xml",
+      "tokens": 2641,
+      "sentences": 138
+    },
+    {
+      "path": "data/phi0474/phi019/phi0474.phi019.perseus-lat2.xml",
+      "work_id": "phi019",
+      "title": "Cum Senatui Gratias Egit",
+      "sha256": "8743c180be6f2cadd41a90377092aa915b493268545a32a0998cfad6f58f5183",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi019/phi0474.phi019.perseus-lat2.xml",
+      "tokens": 4328,
+      "sentences": 225
+    },
+    {
+      "path": "data/phi0474/phi020/phi0474.phi020.perseus-lat2.xml",
+      "work_id": "phi020",
+      "title": "De Domo Sua Ad Pontifices",
+      "sha256": "69cf6658972f2babd9ec36c6c46d3c92e1d6bf249f8afd9e0f62d5bb389872b7",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi020/phi0474.phi020.perseus-lat2.xml",
+      "tokens": 15142,
+      "sentences": 928
+    },
+    {
+      "path": "data/phi0474/phi021/phi0474.phi021.perseus-lat2.xml",
+      "work_id": "phi021",
+      "title": "De Haruspicum Responso in P. Clodium in Senatu Habita",
+      "sha256": "51071257cefce9704701f8aff2035ad0a5fd1dd7e87a166b8d43402a02330ff9",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi021/phi0474.phi021.perseus-lat2.xml",
+      "tokens": 7526,
+      "sentences": 486
+    },
+    {
+      "path": "data/phi0474/phi022/phi0474.phi022.perseus-lat2.xml",
+      "work_id": "phi022",
+      "title": "Pro P. Sestio",
+      "sha256": "8a9fcadf284ca01bf5c62ab193392f5ea0f095ca5a49e3929c2beb4445d0e622",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi022/phi0474.phi022.perseus-lat2.xml",
+      "tokens": 16786,
+      "sentences": 1030
+    },
+    {
+      "path": "data/phi0474/phi023/phi0474.phi023.perseus-lat2.xml",
+      "work_id": "phi023",
+      "title": "In P. Vatinium Testem Interrogatio",
+      "sha256": "2ebc51cc9c5c825d0bcfd193da87547a01b39ce6ddd1f0f272bcf50ea8944e63",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi023/phi0474.phi023.perseus-lat2.xml",
+      "tokens": 4490,
+      "sentences": 241
+    },
+    {
+      "path": "data/phi0474/phi024/phi0474.phi024.perseus-lat2.xml",
+      "work_id": "phi024",
+      "title": "Pro M. Caelio",
+      "sha256": "d910979ec21532dee2513485ab2626dc57e85795a4cfb8f8122c1ee981ec7fd9",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi024/phi0474.phi024.perseus-lat2.xml",
+      "tokens": 8469,
+      "sentences": 540
+    },
+    {
+      "path": "data/phi0474/phi025/phi0474.phi025.perseus-lat2.xml",
+      "work_id": "phi025",
+      "title": "De Provinciis Consularibus In Senatu",
+      "sha256": "8e2b38ad4aa0c0351ee4fb2223aac64fd1b60f353b25f2f168826893a57c9b18",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi025/phi0474.phi025.perseus-lat2.xml",
+      "tokens": 5126,
+      "sentences": 304
+    },
+    {
+      "path": "data/phi0474/phi026/phi0474.phi026.perseus-lat2.xml",
+      "work_id": "phi026",
+      "title": "Pro L. Cornelio Balbo",
+      "sha256": "36f26ff83d7a2f334309714187431bf5dfc2a2a6f12154b716b77da4ff201041",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi026/phi0474.phi026.perseus-lat2.xml",
+      "tokens": 6797,
+      "sentences": 452
+    },
+    {
+      "path": "data/phi0474/phi027/phi0474.phi027.perseus-lat2.xml",
+      "work_id": "phi027",
+      "title": "In L. Calpurnium Pisonem",
+      "sha256": "5b05a5a66fd96ef608a87f20a76390988361188bfa902bc6fc33d051f0b75477",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi027/phi0474.phi027.perseus-lat2.xml",
+      "tokens": 10896,
+      "sentences": 720
+    },
+    {
+      "path": "data/phi0474/phi028/phi0474.phi028.perseus-lat2.xml",
+      "work_id": "phi028",
+      "title": "Pro Cn. Plancio",
+      "sha256": "506bbbd820346001c69605c7502441346737cf6ea34a8459ee91f781dac574e4",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi028/phi0474.phi028.perseus-lat2.xml",
+      "tokens": 11638,
+      "sentences": 769
+    },
+    {
+      "path": "data/phi0474/phi029/phi0474.phi029.perseus-lat2.xml",
+      "work_id": "phi029",
+      "title": "Pro M. Scauro",
+      "sha256": "d966cdd1ee5b7589a2eb17e0168dbeac04a41a27371fe677572936fef5991bc2",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi029/phi0474.phi029.perseus-lat2.xml",
+      "tokens": 2971,
+      "sentences": 228
+    },
+    {
+      "path": "data/phi0474/phi030/phi0474.phi030.perseus-lat2.xml",
+      "work_id": "phi030",
+      "title": "Pro C. Rabirio Postumo",
+      "sha256": "c4e148be165c093a5f920487bf11098cc8b5cf38ee9062b73271cbed83f5c896",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi030/phi0474.phi030.perseus-lat2.xml",
+      "tokens": 4073,
+      "sentences": 331
+    },
+    {
+      "path": "data/phi0474/phi031/phi0474.phi031.perseus-lat2.xml",
+      "work_id": "phi031",
+      "title": "Pro T. Annio Milone",
+      "sha256": "37db813aa530c39710b732f782a9ebdbef8d4bd056563fa28f99ea05e686c8d1",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi031/phi0474.phi031.perseus-lat2.xml",
+      "tokens": 10515,
+      "sentences": 738
+    },
+    {
+      "path": "data/phi0474/phi032/phi0474.phi032.perseus-lat2.xml",
+      "work_id": "phi032",
+      "title": "Pro M. Marcello",
+      "sha256": "ef887d02427f9eeb5342b4d6eca5a85e921d26d5f5e988763e4a8f3fa5fd645c",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi032/phi0474.phi032.perseus-lat2.xml",
+      "tokens": 2767,
+      "sentences": 172
+    },
+    {
+      "path": "data/phi0474/phi033/phi0474.phi033.perseus-lat2.xml",
+      "work_id": "phi033",
+      "title": "Pro Q. Ligario",
+      "sha256": "a996e58d19ad1891cdfa5190413166f7ba14fd22c62438af75f3c3f08d15933d",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi033/phi0474.phi033.perseus-lat2.xml",
+      "tokens": 3280,
+      "sentences": 289
+    },
+    {
+      "path": "data/phi0474/phi034/phi0474.phi034.perseus-lat2.xml",
+      "work_id": "phi034",
+      "title": "Pro Rege Deiotaro Ad. C. Caesarem",
+      "sha256": "61dab01ae88af0ee32497d300bcefb5e57823c01404a3b312bd923091c001446",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi034/phi0474.phi034.perseus-lat2.xml",
+      "tokens": 3904,
+      "sentences": 274
+    },
+    {
+      "path": "data/phi0474/phi035/phi0474.phi035.perseus-lat2.xml",
+      "work_id": "phi035",
+      "title": "Philippicae",
+      "sha256": "bae55ef4ade9b050e35f6811a3bdacc3fd187fbaf6a99e8347f9b9f74d38668d",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi035/phi0474.phi035.perseus-lat2.xml",
+      "tokens": 52572,
+      "sentences": 4796
+    },
+    {
+      "path": "data/phi0474/phi036/phi0474.phi036.perseus-lat2.xml",
+      "work_id": "phi036",
+      "title": "De Inventione",
+      "sha256": "fd6fc7da86c2729a13e72d03ecc0e094591ab43b1e6f057c6d7820fc0760599c",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi036/phi0474.phi036.perseus-lat2.xml",
+      "tokens": 31892,
+      "sentences": 2241
+    },
+    {
+      "path": "data/phi0474/phi037/phi0474.phi037.perseus-lat2.xml",
+      "work_id": "phi037",
+      "title": "De Oratore",
+      "sha256": "0225be81315e410da35cee99a16f295862feb153b84aeaa2d089841b904f671f",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi037/phi0474.phi037.perseus-lat2.xml",
+      "tokens": 61801,
+      "sentences": 3597
+    },
+    {
+      "path": "data/phi0474/phi038/phi0474.phi038.perseus-lat2.xml",
+      "work_id": "phi038",
+      "title": "Partitiones Oratoriae",
+      "sha256": "324b1a321c643b4b4e14ed62f03394da85249bae3db6ea58be26ccfb918dd7b1",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi038/phi0474.phi038.perseus-lat2.xml",
+      "tokens": 9698,
+      "sentences": 660
+    },
+    {
+      "path": "data/phi0474/phi039/phi0474.phi039.perseus-lat2.xml",
+      "work_id": "phi039",
+      "title": "Brutus",
+      "sha256": "28c26d36ee5b3888799beea5c962cf0c45f87bceedf3e973af8afe6a242ce0f7",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi039/phi0474.phi039.perseus-lat2.xml",
+      "tokens": 25080,
+      "sentences": 2065
+    },
+    {
+      "path": "data/phi0474/phi040/phi0474.phi040.perseus-lat2.xml",
+      "work_id": "phi040",
+      "title": "Orator",
+      "sha256": "9a122ec664de62430690863743c6b8c935df5f6d6cbce9d038b8c95a5c48ae98",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi040/phi0474.phi040.perseus-lat2.xml",
+      "tokens": 18361,
+      "sentences": 1287
+    },
+    {
+      "path": "data/phi0474/phi041/phi0474.phi041.perseus-lat2.xml",
+      "work_id": "phi041",
+      "title": "De Optimo Genere Oratorum",
+      "sha256": "bbe45c6faa818e28ae3e954736462fc4b0c08983c480253b58557d9579f839fe",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi041/phi0474.phi041.perseus-lat2.xml",
+      "tokens": 1570,
+      "sentences": 111
+    },
+    {
+      "path": "data/phi0474/phi042/phi0474.phi042.perseus-lat2.xml",
+      "work_id": "phi042",
+      "title": "Topica",
+      "sha256": "ea03ad8bcefd069b6125bb8bcd3d3bd5cb5679719814192dca9de50cbb85d5c0",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi042/phi0474.phi042.perseus-lat2.xml",
+      "tokens": 6802,
+      "sentences": 634
+    },
+    {
+      "path": "data/phi0474/phi043/phi0474.phi043.perseus-lat2.xml",
+      "work_id": "phi043",
+      "title": "De Re Publica",
+      "sha256": "dd486ed43bf366a2f2b481e7f81833f4c3f7e271b1236d43ea3f43c890ed8c4e",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi043/phi0474.phi043.perseus-lat2.xml",
+      "tokens": 21811,
+      "sentences": 1296
+    },
+    {
+      "path": "data/phi0474/phi045/phi0474.phi045.perseus-lat2.xml",
+      "work_id": "phi045",
+      "title": "Academica",
+      "sha256": "ac7a3da67ef56bf4e1d23e6563c73a9bea05e725944fc500d90f74bba1e602e3",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi045/phi0474.phi045.perseus-lat2.xml",
+      "tokens": 4852,
+      "sentences": 271
+    },
+    {
+      "path": "data/phi0474/phi046/phi0474.phi046.perseus-lat2.xml",
+      "work_id": "phi046",
+      "title": "Lucullus",
+      "sha256": "188a8e14f1e53344d8003145f51eec86be9d644ecb16a1b32b862279fd43040e",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi046/phi0474.phi046.perseus-lat2.xml",
+      "tokens": 17935,
+      "sentences": 1227
+    },
+    {
+      "path": "data/phi0474/phi047/phi0474.phi047.perseus-lat2.xml",
+      "work_id": "phi047",
+      "title": "Paradoxa Stoicorum ad M. Brutum",
+      "sha256": "ec88f77f19591820fb415065ef3eae7e5838863d6574d55a6562af1b73d1e8f9",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi047/phi0474.phi047.perseus-lat2.xml",
+      "tokens": 4301,
+      "sentences": 327
+    },
+    {
+      "path": "data/phi0474/phi048/phi0474.phi048.perseus-lat2.xml",
+      "work_id": "phi048",
+      "title": "de Finibus Bonorum et Malorum",
+      "sha256": "3c7d3cbaeb78489fcf1e3571bc17e7052e94c43aed065b22f57d3faa266fb72e",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi048/phi0474.phi048.perseus-lat2.xml",
+      "tokens": 47072,
+      "sentences": 2869
+    },
+    {
+      "path": "data/phi0474/phi049/phi0474.phi049.perseus-lat2.xml",
+      "work_id": "phi049",
+      "title": "Tusculanae Disputationes",
+      "sha256": "e0f8b7ae9c30cbf47f24514f663258c02e134355a02d565de57946ade50d77ed",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi049/phi0474.phi049.perseus-lat2.xml",
+      "tokens": 47046,
+      "sentences": 3608
+    },
+    {
+      "path": "data/phi0474/phi050/phi0474.phi050.perseus-lat2.xml",
+      "work_id": "phi050",
+      "title": "De Natura Deorum",
+      "sha256": "18bd572ae3a4b8af009c37f8fa21d6b90c47bb61789806d9f1ab5db9d524b0d9",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi050/phi0474.phi050.perseus-lat2.xml",
+      "tokens": 36015,
+      "sentences": 2384
+    },
+    {
+      "path": "data/phi0474/phi051/phi0474.phi051.perseus-lat2.xml",
+      "work_id": "phi051",
+      "title": "Cato Maior De Senectute",
+      "sha256": "9c05be8471cec3abc50f0b0166ff4ebbaaff43c804251d3ff2cc19ce9c18fda1",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi051/phi0474.phi051.perseus-lat2.xml",
+      "tokens": 8251,
+      "sentences": 594
+    },
+    {
+      "path": "data/phi0474/phi052/phi0474.phi052.perseus-lat2.xml",
+      "work_id": "phi052",
+      "title": "Laelius De Amicitia",
+      "sha256": "a8c287596f2b134edf99c6f066a0f9c0cf1abe46f66497ad09213d226b494b15",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi052/phi0474.phi052.perseus-lat2.xml",
+      "tokens": 9322,
+      "sentences": 613
+    },
+    {
+      "path": "data/phi0474/phi053/phi0474.phi053.perseus-lat4.xml",
+      "work_id": "phi053",
+      "title": "De Divinatione",
+      "sha256": "3142d6ca280b7e5f7c993fb58e7bb369bdd1396a98bd864d9853f0d035994700",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi053/phi0474.phi053.perseus-lat4.xml",
+      "tokens": 27507,
+      "sentences": 2286
+    },
+    {
+      "path": "data/phi0474/phi054/phi0474.phi054.perseus-lat1.xml",
+      "work_id": "phi054",
+      "title": "De Fato",
+      "sha256": "cf2ecc6736fe6b393cca170d5fdb93dae612647dd93201ac65fa3ac4f2d2319d",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi054/phi0474.phi054.perseus-lat1.xml",
+      "tokens": 5174,
+      "sentences": 359
+    },
+    {
+      "path": "data/phi0474/phi055/phi0474.phi055.perseus-lat1.xml",
+      "work_id": "phi055",
+      "title": "De Officiis",
+      "sha256": "aaad74303cc8d99838372a56b615a27cc136a44a5ea87ec8a24e1e0678062380",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi055/phi0474.phi055.perseus-lat1.xml",
+      "tokens": 33847,
+      "sentences": 2159
+    },
+    {
+      "path": "data/phi0474/phi056/phi0474.phi056.perseus-lat1.xml",
+      "work_id": "phi056",
+      "title": "Epistulae ad Familiares",
+      "sha256": "588161249f82bc3452ba838e20ff34dad182c4d962d5312b2dced00caf0b3bed",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi056/phi0474.phi056.perseus-lat1.xml",
+      "tokens": 115889,
+      "sentences": 9018
+    },
+    {
+      "path": "data/phi0474/phi057/phi0474.phi057.perseus-lat1.xml",
+      "work_id": "phi057",
+      "title": "Letters to Atticus",
+      "sha256": "b2b7e2877703b762e26e20b52af03d97774bef822d6b7158fba5319bdba4001a",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi057/phi0474.phi057.perseus-lat1.xml",
+      "tokens": 122526,
+      "sentences": 12634
+    },
+    {
+      "path": "data/phi0474/phi058/phi0474.phi058.perseus-lat1.xml",
+      "work_id": "phi058",
+      "title": "Letters to and from Quintus",
+      "sha256": "b5a7d2405efb5f3d915b0c47fcf5bd0d6ab683a3a41396bb1e809b4ac8ddb7fc",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi058/phi0474.phi058.perseus-lat1.xml",
+      "tokens": 18349,
+      "sentences": 1449
+    },
+    {
+      "path": "data/phi0474/phi059/phi0474.phi059.perseus-lat1.xml",
+      "work_id": "phi059",
+      "title": "Letters to and from Brutus",
+      "sha256": "0ce0b655433bc3afaf66bef939440c390c712cfd3ddccf4ff1c0e0ce874247a9",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi059/phi0474.phi059.perseus-lat1.xml",
+      "tokens": 9535,
+      "sentences": 711
+    },
+    {
+      "path": "data/phi0474/phi072/phi0474.phi072.perseus-lat1.xml",
+      "work_id": "phi072",
+      "title": "Timaeus",
+      "sha256": "219e94270a856cb7eabe1201a13c6b6bb217902f029cef87a389ebbeda143b34",
+      "url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi072/phi0474.phi072.perseus-lat1.xml",
+      "tokens": 4207,
+      "sentences": 205
+    },
+    {
+      "path": "data/supplement/de_legibus_1.txt",
+      "title": "De Legibus I",
+      "author": "Marcus Tullius Cicero",
+      "url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_I&oldid=136716",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights_note": "Ancient Latin work is public domain. Wikisource transcription and editorial contributions are credited under the site CC BY-SA 4.0 terms.",
+      "attribution": "Marcus Tullius Cicero; Latin Wikisource contributors",
+      "history_url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_I&action=history",
+      "revision": 136716,
+      "revision_timestamp": "2020-06-13T20:55:12Z",
+      "raw_wikitext_sha256": "9c4e489903451ca226ef49b86b4a9b96e464951e9483ebecfb6a6dbfb91ba4eb",
+      "sha256": "0b96ee2ee16ce5837f0002fdaa5f3753c5afd80e0014960add820c3aaa03fd59",
+      "sections": {
+        "first": 1,
+        "last": 63,
+        "count": 63,
+        "contiguous": true
+      },
+      "word_count": 6288,
+      "source_edition": "Unspecified by Wikisource parent work page (editio incognita; fons incognitus).",
+      "cleaning": [
+        "Removed navigation/header templates and centered headings.",
+        "Removed Roman chapter headings, numeric section markers, and dialogue speaker labels.",
+        "Removed editorial angle and square brackets while retaining their text, joining inserted word fragments.",
+        "Collapsed internal whitespace and retained paragraph and sentence boundaries.",
+        "Omitted exactly the malformed Greek token, isolated encoding artifacts, or editorial note counted in omitted_source_artifacts; no Latin wording reconstructed."
+      ],
+      "omitted_source_artifacts": {
+        "nÒmon": 1,
+        "[de amicitia locus]": 1
+      },
+      "work_id": "phi044",
+      "tokens": 6288,
+      "sentences": 373
+    },
+    {
+      "path": "data/supplement/de_legibus_2.txt",
+      "title": "De Legibus II",
+      "author": "Marcus Tullius Cicero",
+      "url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_II&oldid=136717",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights_note": "Ancient Latin work is public domain. Wikisource transcription and editorial contributions are credited under the site CC BY-SA 4.0 terms.",
+      "attribution": "Marcus Tullius Cicero; Latin Wikisource contributors",
+      "history_url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_II&action=history",
+      "revision": 136717,
+      "revision_timestamp": "2020-06-13T20:55:48Z",
+      "raw_wikitext_sha256": "27945c15c66ddba7d40aa31d8b52f78056b4fca2c2bbe53a9f067b4170be5a23",
+      "sha256": "4c81fc8146b799daaa31eefa2278543c5fc4877b527714156e87759eef755ad0",
+      "sections": {
+        "first": 1,
+        "last": 69,
+        "count": 69,
+        "contiguous": true
+      },
+      "word_count": 7358,
+      "source_edition": "Unspecified by Wikisource parent work page (editio incognita; fons incognitus).",
+      "cleaning": [
+        "Removed navigation/header templates and centered headings.",
+        "Removed Roman chapter headings, numeric section markers, and dialogue speaker labels.",
+        "Removed editorial angle and square brackets while retaining their text, joining inserted word fragments.",
+        "Collapsed internal whitespace and retained paragraph and sentence boundaries.",
+        "Omitted exactly the malformed Greek token, isolated encoding artifacts, or editorial note counted in omitted_source_artifacts; no Latin wording reconstructed."
+      ],
+      "omitted_source_artifacts": {
+        "ë": 1
+      },
+      "work_id": "phi044",
+      "tokens": 7358,
+      "sentences": 489
+    },
+    {
+      "path": "data/supplement/de_legibus_3.txt",
+      "title": "De Legibus III",
+      "author": "Marcus Tullius Cicero",
+      "url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_III&oldid=274034",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights_note": "Ancient Latin work is public domain. Wikisource transcription and editorial contributions are credited under the site CC BY-SA 4.0 terms.",
+      "attribution": "Marcus Tullius Cicero; Latin Wikisource contributors",
+      "history_url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_III&action=history",
+      "revision": 274034,
+      "revision_timestamp": "2026-07-19T19:44:50Z",
+      "raw_wikitext_sha256": "7f3e9ef0905a1373a6c3a6eb6bf2e6a17b55b4c9a8ffed753df6d0557f7eeb0c",
+      "sha256": "9e98460d2e138bcba0ccb029abde0306649902df9f9a00eb39dd2752b2693fb1",
+      "sections": {
+        "first": 1,
+        "last": 49,
+        "count": 49,
+        "contiguous": true
+      },
+      "word_count": 4689,
+      "source_edition": "Unspecified by Wikisource parent work page (editio incognita; fons incognitus).",
+      "cleaning": [
+        "Removed navigation/header templates and centered headings.",
+        "Removed Roman chapter headings, numeric section markers, and dialogue speaker labels.",
+        "Removed editorial angle and square brackets while retaining their text, joining inserted word fragments.",
+        "Collapsed internal whitespace and retained paragraph and sentence boundaries.",
+        "Omitted exactly the malformed Greek token, isolated encoding artifacts, or editorial note counted in omitted_source_artifacts; no Latin wording reconstructed."
+      ],
+      "omitted_source_artifacts": {
+        "ë": 1,
+        "Ü": 2
+      },
+      "work_id": "phi044",
+      "tokens": 4689,
+      "sentences": 352
+    },
+    {
+      "path": "data/supplement/de_officiis_hapax_breakdown.txt",
+      "work_id": "phi055",
+      "title": "De Officiis 1.137: split reading alongside honorary hapax",
+      "author": "Marcus Tullius Cicero",
+      "source_edition": "De officiis, Latin text with an English translation by Walter Miller",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/De_Officiis.pdf",
+      "section": "1.137",
+      "license": "Public domain (ancient text)",
+      "sha256": "db28bc26a2aec96a08c3747fa854bc3e80dc87f0e4361a0f8fcadb9fc414a325",
+      "cleaning": [
+        "Retained only the contiguous Latin phrase adhibeatur et contumelia.",
+        "Added this split reading alongside the intentionally retained fused spelling adhibeaturetcontumelia in the pinned Perseus source; the fused form remains a single occurrence.",
+        "The component words already occur separately in the base corpus, but their stem trigram was absent. This supplement adds one occurrence of the three-token sequence without duplicating the paragraph."
+      ],
+      "fused_source_url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi055/phi0474.phi055.perseus-lat1.xml#L899",
+      "tokens": 3,
+      "sentences": 1
+    },
+    {
+      "author": "Marcus Tullius Cicero",
+      "source_edition": "Emil Baehrens, Poetae Latini Minores, vol. I, Leipzig: Teubner, 1879, pp. 3–28.",
+      "license": "Public domain (ancient text; edition published 1879, editor died 1888)",
+      "attribution": "Marcus Tullius Cicero; editor Emil Baehrens; digitized copy contributed by Robarts Library, University of Toronto, via Internet Archive.",
+      "url": "https://archive.org/details/poetaelatinimino12baeh",
+      "raw_ocr_url": "https://archive.org/download/poetaelatinimino12baeh/poetaelatinimino12baeh_abbyy.gz",
+      "raw_ocr_sha256": "92e598ed9bdbe06098459025eb6b49ccb17896d6eb1675fc6e6efe0add44d13d",
+      "retrieved": "2026-09-24",
+      "reproduction": "python3 tools/import_aratea.py /path/to/poetaelatinimino12baeh_abbyy.gz",
+      "ocr_audit": "data/supplement/aratea_ocr_corrections.json",
+      "cleaning": [
+        "Selected large roman body type from ABBYY layout; removed small-type apparatus, italic witness citations, page headers, headings, line numbers and fragment labels.",
+        "Excluded all 13 large italic Grotius supplement verses (listed in audit). Retained the edition’s textual readings and minor editorial emendations within otherwise surviving verses.",
+        "Applied explicit page-scoped, whole-token OCR corrections checked against page images; corrected print-line hyphenation; retained line boundaries and gaps.",
+        "Full poetic collections are included even where short passages are also quoted in the prose corpus; this overlap is intentional and disclosed."
+      ],
+      "scope_note": "Coverage is the surviving collection printed in this edition, not a claim that every fragment attributed in later scholarship has been recovered.",
+      "path": "data/supplement/poetry_aratea.txt",
+      "work_id": "cicero-aratea",
+      "title": "Aratea: fragments I–XXXII and continuous text 1–480",
+      "printed_pages": "3–27",
+      "extent": "32 opening fragments and surviving continuous text numbered through verse480; original lacunae and the split verse453 remain gaps.",
+      "sha256": "732ea3b0ccd924a3d026e559135e743b227bc8c2b14bf447541c612dbffd55dd",
+      "word_count": 3504,
+      "tokens": 3504,
+      "sentences": 601
+    },
+    {
+      "path": "data/supplement/poetry_consulatu_missing.txt",
+      "work_id": "cicero-consulatu-fragments",
+      "title": "De consulatu suo: fragments I, III, IV, V, VII",
+      "author": "Marcus Tullius Cicero",
+      "url": "https://www.tha.de/~harsch/Chronologia/Lsante01/Cicero/cic_ccon.html",
+      "license": "Public domain (ancient Latin quotations)",
+      "rights_note": "Only the ancient poetic quotations are reproduced. Modern explanatory prose and apparatus are excluded.",
+      "attribution": "Marcus Tullius Cicero; preserved by the ancient witnesses listed per fragment; transcription consulted in Bibliotheca Augustana.",
+      "source_edition": "J. Soubiran, Cicéron: Aratea, fragments poétiques, Paris 1972 (as identified by Bibliotheca Augustana).",
+      "retrieved": "2026-09-24",
+      "raw_html_sha256": "c8a09dfbcc7c39e34df90365098529d85addfd4b33694cb12069a565fe97e555",
+      "sha256": "6659eab35b4c96d3366a9fc95a90984e947a95c82b8dedf498e3247d238f7619",
+      "word_count": 28,
+      "fragments": [
+        {
+          "fragment": "I",
+          "ancient_witness": "Servius, ad Bucolica VIII.105",
+          "text": "Corripuit tremulis altaria flammis",
+          "tokens": 4
+        },
+        {
+          "fragment": "III",
+          "ancient_witness": "Nonius Marcellus p. 204; M. Lindsay p. 300",
+          "text": "Atque animo pendens noctu eventa timebat.",
+          "tokens": 6
+        },
+        {
+          "fragment": "IV",
+          "ancient_witness": "Probus IV p. 248 K.",
+          "text": "Nam quasi vos sibi dedecori genuere parentes.",
+          "tokens": 7
+        },
+        {
+          "fragment": "V",
+          "ancient_witness": "Nonius Marcellus p. 204; M. Lindsay p. 300",
+          "text": "Quorum luxuries fortunas, censa peredit.",
+          "tokens": 5
+        },
+        {
+          "fragment": "VII",
+          "ancient_witness": "Pseudo-Sallust, In Ciceronem III.5",
+          "text": "O fortunatam natam me consule Romam!",
+          "tokens": 6
+        }
+      ],
+      "cleaning": [
+        "Extracted the first h3 verse under each selected fragment heading.",
+        "Removed inline typography, decoded HTML entities, omitted one editorial dagger, normalized whitespace.",
+        "Kept each disconnected fragment separated by a blank line."
+      ],
+      "overlap_audit": {
+        "perseus_revision": "01272812b540bf6a948f358754e43e3d8926c367",
+        "method": "Searched normalized Latin word sequences in the TEI bodies of the highest-numbered Latin edition of every phi0474 work, with the generator TEI extraction rules; inspected orthographic differences for fragment IX.",
+        "result": "These five full-line snippets were not found in the selected base corpus. Other collection fragments were omitted from this supplement because they are already quoted in the included prose works."
+      },
+      "corroborating_wikisource": [
+        {
+          "title": "De consulatu suo",
+          "revision": 274796,
+          "url": "https://la.wikisource.org/w/index.php?title=De_consulatu_suo&oldid=274796",
+          "raw_wikitext_sha256": "10afe782600d42977e8a4ba7049dd0a1da8635ae26c985f9f151d9bed552207d"
+        }
+      ],
+      "tokens": 28,
+      "sentences": 5
+    },
+    {
+      "author": "Marcus Tullius Cicero",
+      "source_edition": "Emil Baehrens, Poetae Latini Minores, vol. I, Leipzig: Teubner, 1879, pp. 3–28.",
+      "license": "Public domain (ancient text; edition published 1879, editor died 1888)",
+      "attribution": "Marcus Tullius Cicero; editor Emil Baehrens; digitized copy contributed by Robarts Library, University of Toronto, via Internet Archive.",
+      "url": "https://archive.org/details/poetaelatinimino12baeh",
+      "raw_ocr_url": "https://archive.org/download/poetaelatinimino12baeh/poetaelatinimino12baeh_abbyy.gz",
+      "raw_ocr_sha256": "92e598ed9bdbe06098459025eb6b49ccb17896d6eb1675fc6e6efe0add44d13d",
+      "retrieved": "2026-09-24",
+      "reproduction": "python3 tools/import_aratea.py /path/to/poetaelatinimino12baeh_abbyy.gz",
+      "ocr_audit": "data/supplement/aratea_ocr_corrections.json",
+      "cleaning": [
+        "Selected large roman body type from ABBYY layout; removed small-type apparatus, italic witness citations, page headers, headings, line numbers and fragment labels.",
+        "Excluded all 13 large italic Grotius supplement verses (listed in audit). Retained the edition’s textual readings and minor editorial emendations within otherwise surviving verses.",
+        "Applied explicit page-scoped, whole-token OCR corrections checked against page images; corrected print-line hyphenation; retained line boundaries and gaps.",
+        "Full poetic collections are included even where short passages are also quoted in the prose corpus; this overlap is intentional and disclosed."
+      ],
+      "scope_note": "Coverage is the surviving collection printed in this edition, not a claim that every fragment attributed in later scholarship has been recovered.",
+      "path": "data/supplement/poetry_prognostica.txt",
+      "work_id": "cicero-prognostica",
+      "title": "Prognostica: fragments I–IX",
+      "printed_pages": "27–28",
+      "extent": "All nine fragments (27 printed verse lines) in this edition.",
+      "sha256": "69298d3d9d0b40c3a6196538706a098ba2d1a37d1a4803e9d85ab4991a182222",
+      "word_count": 167,
+      "tokens": 167,
+      "sentences": 27
+    }
+  ],
+  "stats": {
+    "works": 63,
+    "source_files": 66,
+    "tokens": 1127568,
+    "sentences": 84560,
+    "words": 77666,
+    "stems": 35089,
+    "bigrams": 507854,
+    "trigrams": 909749,
+    "max_word_length": 22,
+    "model_bytes": 37828868
+  },
+  "model_sha256": "21b734a0df1461778f6bcd84b02da3cebe92183e5e7ff6f0435511575209cf71"
+}

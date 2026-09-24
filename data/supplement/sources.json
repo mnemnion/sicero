@@ -1,0 +1,103 @@
+[
+  {
+    "path": "data/supplement/de_legibus_1.txt",
+    "title": "De Legibus I",
+    "author": "Marcus Tullius Cicero",
+    "url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_I&oldid=136716",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_note": "Ancient Latin work is public domain. Wikisource transcription and editorial contributions are credited under the site CC BY-SA 4.0 terms.",
+    "attribution": "Marcus Tullius Cicero; Latin Wikisource contributors",
+    "history_url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_I&action=history",
+    "revision": 136716,
+    "revision_timestamp": "2020-06-13T20:55:12Z",
+    "raw_wikitext_sha256": "9c4e489903451ca226ef49b86b4a9b96e464951e9483ebecfb6a6dbfb91ba4eb",
+    "sha256": "0b96ee2ee16ce5837f0002fdaa5f3753c5afd80e0014960add820c3aaa03fd59",
+    "sections": {
+      "first": 1,
+      "last": 63,
+      "count": 63,
+      "contiguous": true
+    },
+    "word_count": 6288,
+    "source_edition": "Unspecified by Wikisource parent work page (editio incognita; fons incognitus).",
+    "cleaning": [
+      "Removed navigation/header templates and centered headings.",
+      "Removed Roman chapter headings, numeric section markers, and dialogue speaker labels.",
+      "Removed editorial angle and square brackets while retaining their text, joining inserted word fragments.",
+      "Collapsed internal whitespace and retained paragraph and sentence boundaries.",
+      "Omitted exactly the malformed Greek token, isolated encoding artifacts, or editorial note counted in omitted_source_artifacts; no Latin wording reconstructed."
+    ],
+    "omitted_source_artifacts": {
+      "nÒmon": 1,
+      "[de amicitia locus]": 1
+    }
+  },
+  {
+    "path": "data/supplement/de_legibus_2.txt",
+    "title": "De Legibus II",
+    "author": "Marcus Tullius Cicero",
+    "url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_II&oldid=136717",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_note": "Ancient Latin work is public domain. Wikisource transcription and editorial contributions are credited under the site CC BY-SA 4.0 terms.",
+    "attribution": "Marcus Tullius Cicero; Latin Wikisource contributors",
+    "history_url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_II&action=history",
+    "revision": 136717,
+    "revision_timestamp": "2020-06-13T20:55:48Z",
+    "raw_wikitext_sha256": "27945c15c66ddba7d40aa31d8b52f78056b4fca2c2bbe53a9f067b4170be5a23",
+    "sha256": "4c81fc8146b799daaa31eefa2278543c5fc4877b527714156e87759eef755ad0",
+    "sections": {
+      "first": 1,
+      "last": 69,
+      "count": 69,
+      "contiguous": true
+    },
+    "word_count": 7358,
+    "source_edition": "Unspecified by Wikisource parent work page (editio incognita; fons incognitus).",
+    "cleaning": [
+      "Removed navigation/header templates and centered headings.",
+      "Removed Roman chapter headings, numeric section markers, and dialogue speaker labels.",
+      "Removed editorial angle and square brackets while retaining their text, joining inserted word fragments.",
+      "Collapsed internal whitespace and retained paragraph and sentence boundaries.",
+      "Omitted exactly the malformed Greek token, isolated encoding artifacts, or editorial note counted in omitted_source_artifacts; no Latin wording reconstructed."
+    ],
+    "omitted_source_artifacts": {
+      "ë": 1
+    }
+  },
+  {
+    "path": "data/supplement/de_legibus_3.txt",
+    "title": "De Legibus III",
+    "author": "Marcus Tullius Cicero",
+    "url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_III&oldid=274034",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "rights_note": "Ancient Latin work is public domain. Wikisource transcription and editorial contributions are credited under the site CC BY-SA 4.0 terms.",
+    "attribution": "Marcus Tullius Cicero; Latin Wikisource contributors",
+    "history_url": "https://la.wikisource.org/w/index.php?title=De_legibus/Liber_III&action=history",
+    "revision": 274034,
+    "revision_timestamp": "2026-07-19T19:44:50Z",
+    "raw_wikitext_sha256": "7f3e9ef0905a1373a6c3a6eb6bf2e6a17b55b4c9a8ffed753df6d0557f7eeb0c",
+    "sha256": "9e98460d2e138bcba0ccb029abde0306649902df9f9a00eb39dd2752b2693fb1",
+    "sections": {
+      "first": 1,
+      "last": 49,
+      "count": 49,
+      "contiguous": true
+    },
+    "word_count": 4689,
+    "source_edition": "Unspecified by Wikisource parent work page (editio incognita; fons incognitus).",
+    "cleaning": [
+      "Removed navigation/header templates and centered headings.",
+      "Removed Roman chapter headings, numeric section markers, and dialogue speaker labels.",
+      "Removed editorial angle and square brackets while retaining their text, joining inserted word fragments.",
+      "Collapsed internal whitespace and retained paragraph and sentence boundaries.",
+      "Omitted exactly the malformed Greek token, isolated encoding artifacts, or editorial note counted in omitted_source_artifacts; no Latin wording reconstructed."
+    ],
+    "omitted_source_artifacts": {
+      "ë": 1,
+      "Ü": 2
+    }
+  }
+]

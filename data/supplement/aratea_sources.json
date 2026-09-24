@@ -1,0 +1,54 @@
+[
+  {
+    "author": "Marcus Tullius Cicero",
+    "source_edition": "Emil Baehrens, Poetae Latini Minores, vol. I, Leipzig: Teubner, 1879, pp. 3–28.",
+    "license": "Public domain (ancient text; edition published 1879, editor died 1888)",
+    "attribution": "Marcus Tullius Cicero; editor Emil Baehrens; digitized copy contributed by Robarts Library, University of Toronto, via Internet Archive.",
+    "url": "https://archive.org/details/poetaelatinimino12baeh",
+    "raw_ocr_url": "https://archive.org/download/poetaelatinimino12baeh/poetaelatinimino12baeh_abbyy.gz",
+    "raw_ocr_sha256": "92e598ed9bdbe06098459025eb6b49ccb17896d6eb1675fc6e6efe0add44d13d",
+    "retrieved": "2026-09-24",
+    "reproduction": "python3 tools/import_aratea.py /path/to/poetaelatinimino12baeh_abbyy.gz",
+    "ocr_audit": "data/supplement/aratea_ocr_corrections.json",
+    "cleaning": [
+      "Selected large roman body type from ABBYY layout; removed small-type apparatus, italic witness citations, page headers, headings, line numbers and fragment labels.",
+      "Excluded all 13 large italic Grotius supplement verses (listed in audit). Retained the edition’s textual readings and minor editorial emendations within otherwise surviving verses.",
+      "Applied explicit page-scoped, whole-token OCR corrections checked against page images; corrected print-line hyphenation; retained line boundaries and gaps.",
+      "Full poetic collections are included even where short passages are also quoted in the prose corpus; this overlap is intentional and disclosed."
+    ],
+    "scope_note": "Coverage is the surviving collection printed in this edition, not a claim that every fragment attributed in later scholarship has been recovered.",
+    "path": "data/supplement/poetry_aratea.txt",
+    "work_id": "cicero-aratea",
+    "title": "Aratea: fragments I–XXXII and continuous text 1–480",
+    "printed_pages": "3–27",
+    "extent": "32 opening fragments and surviving continuous text numbered through verse480; original lacunae and the split verse453 remain gaps.",
+    "sha256": "732ea3b0ccd924a3d026e559135e743b227bc8c2b14bf447541c612dbffd55dd",
+    "word_count": 3504
+  },
+  {
+    "author": "Marcus Tullius Cicero",
+    "source_edition": "Emil Baehrens, Poetae Latini Minores, vol. I, Leipzig: Teubner, 1879, pp. 3–28.",
+    "license": "Public domain (ancient text; edition published 1879, editor died 1888)",
+    "attribution": "Marcus Tullius Cicero; editor Emil Baehrens; digitized copy contributed by Robarts Library, University of Toronto, via Internet Archive.",
+    "url": "https://archive.org/details/poetaelatinimino12baeh",
+    "raw_ocr_url": "https://archive.org/download/poetaelatinimino12baeh/poetaelatinimino12baeh_abbyy.gz",
+    "raw_ocr_sha256": "92e598ed9bdbe06098459025eb6b49ccb17896d6eb1675fc6e6efe0add44d13d",
+    "retrieved": "2026-09-24",
+    "reproduction": "python3 tools/import_aratea.py /path/to/poetaelatinimino12baeh_abbyy.gz",
+    "ocr_audit": "data/supplement/aratea_ocr_corrections.json",
+    "cleaning": [
+      "Selected large roman body type from ABBYY layout; removed small-type apparatus, italic witness citations, page headers, headings, line numbers and fragment labels.",
+      "Excluded all 13 large italic Grotius supplement verses (listed in audit). Retained the edition’s textual readings and minor editorial emendations within otherwise surviving verses.",
+      "Applied explicit page-scoped, whole-token OCR corrections checked against page images; corrected print-line hyphenation; retained line boundaries and gaps.",
+      "Full poetic collections are included even where short passages are also quoted in the prose corpus; this overlap is intentional and disclosed."
+    ],
+    "scope_note": "Coverage is the surviving collection printed in this edition, not a claim that every fragment attributed in later scholarship has been recovered.",
+    "path": "data/supplement/poetry_prognostica.txt",
+    "work_id": "cicero-prognostica",
+    "title": "Prognostica: fragments I–IX",
+    "printed_pages": "27–28",
+    "extent": "All nine fragments (27 printed verse lines) in this edition.",
+    "sha256": "69298d3d9d0b40c3a6196538706a098ba2d1a37d1a4803e9d85ab4991a182222",
+    "word_count": 167
+  }
+]

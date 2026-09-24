@@ -1,0 +1,28 @@
+// Zig package metadata for sicero
+.{
+    .name = .sicero,
+
+    .version = "0.0.1",
+
+    .minimum_zig_version = "0.16.0",
+
+    .fingerprint = 0xfddfd6b489d1b76,
+
+    .dependencies = .{
+        .zg = .{
+            .url = "https://codeberg.org/atman/zg/archive/v0.16.2.tar.gz",
+            .hash = "zg-0.16.2-oGqU3HqftgI6rwFS90ypwfjgToH8Pz829OKuFURlm773",
+        },
+    },
+
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "data",
+        "tools",
+        "docs",
+        "LICENSE",
+        "README.md",
+    },
+}

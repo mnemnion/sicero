@@ -1,0 +1,67 @@
+[
+  {
+    "path": "data/supplement/poetry_consulatu_missing.txt",
+    "work_id": "cicero-consulatu-fragments",
+    "title": "De consulatu suo: fragments I, III, IV, V, VII",
+    "author": "Marcus Tullius Cicero",
+    "url": "https://www.tha.de/~harsch/Chronologia/Lsante01/Cicero/cic_ccon.html",
+    "license": "Public domain (ancient Latin quotations)",
+    "rights_note": "Only the ancient poetic quotations are reproduced. Modern explanatory prose and apparatus are excluded.",
+    "attribution": "Marcus Tullius Cicero; preserved by the ancient witnesses listed per fragment; transcription consulted in Bibliotheca Augustana.",
+    "source_edition": "J. Soubiran, Cicéron: Aratea, fragments poétiques, Paris 1972 (as identified by Bibliotheca Augustana).",
+    "retrieved": "2026-09-24",
+    "raw_html_sha256": "c8a09dfbcc7c39e34df90365098529d85addfd4b33694cb12069a565fe97e555",
+    "sha256": "6659eab35b4c96d3366a9fc95a90984e947a95c82b8dedf498e3247d238f7619",
+    "word_count": 28,
+    "fragments": [
+      {
+        "fragment": "I",
+        "ancient_witness": "Servius, ad Bucolica VIII.105",
+        "text": "Corripuit tremulis altaria flammis",
+        "tokens": 4
+      },
+      {
+        "fragment": "III",
+        "ancient_witness": "Nonius Marcellus p. 204; M. Lindsay p. 300",
+        "text": "Atque animo pendens noctu eventa timebat.",
+        "tokens": 6
+      },
+      {
+        "fragment": "IV",
+        "ancient_witness": "Probus IV p. 248 K.",
+        "text": "Nam quasi vos sibi dedecori genuere parentes.",
+        "tokens": 7
+      },
+      {
+        "fragment": "V",
+        "ancient_witness": "Nonius Marcellus p. 204; M. Lindsay p. 300",
+        "text": "Quorum luxuries fortunas, censa peredit.",
+        "tokens": 5
+      },
+      {
+        "fragment": "VII",
+        "ancient_witness": "Pseudo-Sallust, In Ciceronem III.5",
+        "text": "O fortunatam natam me consule Romam!",
+        "tokens": 6
+      }
+    ],
+    "cleaning": [
+      "Extracted the first h3 verse under each selected fragment heading.",
+      "Removed inline typography, decoded HTML entities, omitted one editorial dagger, normalized whitespace.",
+      "Kept each disconnected fragment separated by a blank line."
+    ],
+    "overlap_audit": {
+      "perseus_revision": "01272812b540bf6a948f358754e43e3d8926c367",
+      "method": "Searched normalized Latin word sequences in the TEI bodies of the highest-numbered Latin edition of every phi0474 work, with the generator TEI extraction rules; inspected orthographic differences for fragment IX.",
+      "result": "These five full-line snippets were not found in the selected base corpus. Other collection fragments were omitted from this supplement because they are already quoted in the included prose works."
+    },
+    "corroborating_wikisource": [
+      {
+        "title": "De consulatu suo",
+        "revision": 274796,
+        "url": "https://la.wikisource.org/w/index.php?title=De_consulatu_suo&oldid=274796",
+        "raw_wikitext_sha256": "10afe782600d42977e8a4ba7049dd0a1da8635ae26c985f9f151d9bed552207d"
+      }
+    ]
+  }
+]

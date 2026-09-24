@@ -1,0 +1,46 @@
+{
+  "perseus_revision": "01272812b540bf6a948f358754e43e3d8926c367",
+  "already_covered": [
+    {
+      "title": "De Mario, 13-line eagle fragment",
+      "source": "De divinatione I.67",
+      "path": "data/phi0474/phi053/phi0474.phi053.perseus-lat4.xml",
+      "verification": "Inspected complete 13-line quoted passage from hic iovis altisoni through sic aquilae clarum firmavit iuppiter omen. Selected Perseus edition reads subigit where Wikisource reads subrigit.",
+      "wikisource_revision": 129277,
+      "url": "https://la.wikisource.org/w/index.php?title=De_Mario&oldid=129277"
+    },
+    {
+      "title": "De consulatu suo, fragment II",
+      "source": "De divinatione I.17-22",
+      "path": "data/phi0474/phi053/phi0474.phi053.perseus-lat4.xml",
+      "verification": "Both opening principio aetherio flammatus iuppiter igni and ending quod patriae vacat id studiis nobisque sacrasti present, enclosing 481 tokens."
+    },
+    {
+      "title": "De consulatu suo, fragment VI",
+      "source": "De officiis I.77",
+      "path": "data/phi0474/phi055/phi0474.phi055.perseus-lat1.xml",
+      "verification": "Full line cedant arma togae concedat laurea laudi present."
+    },
+    {
+      "title": "De consulatu suo, fragment VIII",
+      "source": "Epistulae ad Atticum II.3.4",
+      "path": "data/phi0474/phi057/phi0474.phi057.perseus-lat1.xml",
+      "verification": "Inspected all three quoted lines, interea cursus through hos retine atque auge famam laudesque bonorum."
+    },
+    {
+      "title": "De consulatu suo, fragment IX",
+      "source": "Epistulae ad Atticum II.15.3",
+      "path": "data/phi0474/phi057/phi0474.phi057.perseus-lat1.xml",
+      "verification": "Source has in montis patrios et ad incunabula nostra; Augustana collection has montes."
+    }
+  ],
+  "added_fragments": [
+    "I",
+    "III",
+    "IV",
+    "V",
+    "VII"
+  ],
+  "added_path": "data/supplement/poetry_consulatu_missing.txt",
+  "limitation": "Coverage is of the checked online fragment collections, not a claim that every fragment of every lost work is extant or included."
+}

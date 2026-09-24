@@ -1,0 +1,19 @@
+[
+  {
+    "path": "data/supplement/de_officiis_hapax_breakdown.txt",
+    "work_id": "phi055",
+    "title": "De Officiis 1.137: split reading alongside honorary hapax",
+    "author": "Marcus Tullius Cicero",
+    "source_edition": "De officiis, Latin text with an English translation by Walter Miller",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/De_Officiis.pdf",
+    "section": "1.137",
+    "license": "Public domain (ancient text)",
+    "sha256": "db28bc26a2aec96a08c3747fa854bc3e80dc87f0e4361a0f8fcadb9fc414a325",
+    "cleaning": [
+      "Retained only the contiguous Latin phrase adhibeatur et contumelia.",
+      "Added this split reading alongside the intentionally retained fused spelling adhibeaturetcontumelia in the pinned Perseus source; the fused form remains a single occurrence.",
+      "The component words already occur separately in the base corpus, but their stem trigram was absent. This supplement adds one occurrence of the three-token sequence without duplicating the paragraph."
+    ],
+    "fused_source_url": "https://github.com/PerseusDL/canonical-latinLit/blob/01272812b540bf6a948f358754e43e3d8926c367/data/phi0474/phi055/phi0474.phi055.perseus-lat1.xml#L899"
+  }
+]
