@@ -5,9 +5,9 @@ This is lorem ipsum on crack.
 
 The goal is to take a stream of text, and replace all the Latin letters
 in it with Latin words of the same grapheme width, leaving everything
-else alone.  I'm working on a reflow program, `flong`, and I don't want
-to include the actual sample paragraphs when I release it: so why not
-over-engineer a solution?
+else alone.  I'm working on a reflow program, `[redacted]`, and I don't
+want to include the actual sample paragraphs when I release it: so why
+not over-engineer a solution?
 
 We're going to stitch together a few Weird Tricks to get a decent
 result.  We begin with Cicero: all of it.  Make it into stemmed triples,
@@ -65,6 +65,8 @@ Like this:
           → constrained stochastic decode
           → discard bindings
           → next paragraph
+
+
 ### And This
 
 ```txt
@@ -80,6 +82,7 @@ transition score:
 emission-ish score:
     P(surface(w) | stem(w))
 ```
+
 
 ## Function Words
 
