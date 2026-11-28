@@ -10,9 +10,8 @@
 
     .dependencies = .{
         .zg = .{
-            // .url = "https://codeberg.org/atman/zg/archive/v0.16.2.tar.gz",
-            // .hash = "zg-0.16.2-oGqU3HqftgI6rwFS90ypwfjgToH8Pz829OKuFURlm773",
-            .path = "../zg",
+            .url = "https://codeberg.org/atman/zg/archive/v0.18.17.tar.gz",
+            .hash = "zg-0.18.17-oGqU3HLdoAIABVFji2TEptNH-Is3rb3y2hXx54E3JP9k",
         },
     },
 
