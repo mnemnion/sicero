@@ -332,7 +332,8 @@ test "malformed UTF-8 never enters a replaceable word" {
 }
 
 test "long combining clusters have no byte-sized length limit" {
-    const input = "A" ++ "\u{0301}" ** 200 ++ "b";
+    const marks: [200][2]u8 = @splat("\u{0301}".*);
+    const input = "A" ++ std.mem.asBytes(&marks).* ++ "b";
     const tokens = try tokenize(testing.allocator, input);
     defer deinitTokens(testing.allocator, tokens);
     try expectEqual(1, tokens.len);

@@ -292,7 +292,7 @@ test "seeded document decoding is reproducible and leaves gaps intact" {
 test "unattested long words still replace every letter with equal width" {
     var decoder = try init(std.testing.allocator, 1);
     defer decoder.deinit();
-    const input = "x" ** 300;
+    const input = &@as([300]u8, @splat('x'));
     const result = try decoded(&decoder, input);
     defer std.testing.allocator.free(result);
     try expect(result.len == input.len);
